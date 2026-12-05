@@ -153,7 +153,7 @@
         "    super().printInfo()\n",
         "    print(self.__carbs)"
       ],
-      "execution_count": 8,
+      "execution_count": null,
       "outputs": []
     },
     {
@@ -170,7 +170,7 @@
         },
         "outputId": "79fb2d27-6258-4bb7-cafd-11ebee5a49ea"
       },
-      "execution_count": 9,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -234,7 +234,7 @@
       "metadata": {
         "id": "ORvyPIBdTVF9"
       },
-      "execution_count": 11,
+      "execution_count": null,
       "outputs": []
     }
   ]
